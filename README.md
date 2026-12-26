@@ -3,7 +3,7 @@
   <tr>
     <td width="65%" valign="middle">
       <h1>Hi, I'm Tatag Wildan Baihaqy,</h1>
-      <p><b>Software Engineering Technology</b> student (2025)<br>at <b>Politeknik Negeri Cilacap</b> 🎓</p>
+      <p><b>Software Engineering Technology</b> student (2025)<br>at <b>Politeknik Negeri Cilacap</b> </p>
       <p>
         •  Currently learning: <b>Software Development &amp; Web Technologies</b><br>
         •  Major: <b>Teknologi Rekayasa Perangkat Lunak</b><br>
