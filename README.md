@@ -10,9 +10,9 @@
       </p>
       <p>
         <a href="https://github.com/WildanBaihaqii">GitHub</a> •
-        <a href="https://instagram.com/wldnbhq">Instagram</a>
+        <a href="https://instagram.com/wldnbhq_">Instagram</a>
       </p>
-<p><i>"Kodingannya jalan. Saya juga nggak tahu kenapa."</i></p>
+<p>"Kodingannya jalan. Saya juga nggak tahu kenapa."</p>
 </td>
 <td width="35%" align="center" valign="middle">
 <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHQ2c3hoa3hsMWs3enl0NXZnMWdmcDd6Ynh4YnhoenowYmVnZjV4bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Ost3cngw0Hwm4/giphy.gif" width="240" alt="Profile GIF" />
@@ -22,7 +22,7 @@
 <td colspan="2" align="center">
 <h2>🌐 Socials</h2>
 <img src="https://img.shields.io/badge/Discord-bhqwldn__-%237289DA.svg?logo=discord&amp;logoColor=white" alt="Discord">
-<a href="https://instagram.com/wldnbhq"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&amp;logoColor=white" alt="Instagram"></a>
+<a href="https://instagram.com/wldnbhq_"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&amp;logoColor=white" alt="Instagram"></a>
 <a href="https://tiktok.com/@wldnbhq"><img src="https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&amp;logoColor=white" alt="TikTok"></a>
 <a href="mailto:wldnbhaq@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&amp;logoColor=white" alt="email"></a>
 </td>
