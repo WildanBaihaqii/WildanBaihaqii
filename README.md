@@ -1,5 +1,5 @@
 
-<table border="0" width="100%">
+<table border="0" width="200%">
   <tr>
     <td width="65%" valign="middle">
       <h1>Hi, I'm Tatag Wildan Baihaqy,</h1>
