@@ -1,75 +1,32 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0d1117&amp;height=140&amp;section=header&amp;text=Tatag%20Wildan%20Baihaqy&amp;fontSize=40&amp;fontColor=ffffff&amp;fontAlignY=55" width="100%" alt="Tatag Wildan Baihaqy">
-
-<table>
-<tr>
-<td align="center">
-<h3>About Me</h3>
-<p>Software Engineering Technology, class of 2025<br>
-Politeknik Negeri Cilacap</p>
-<p>Right now I'm learning software and web development.</p>
-</td>
-</tr>
+# 💫 About Me:
+<table border="0" width="100%">
+  <tr>
+    <td width="65%" valign="middle">
+      <h1>Hi, I'm Tatag Wildan Baihaqy 👋</h1>
+      <p><b>Software Engineering Technology</b> student (2025)<br>at <b>Politeknik Negeri Cilacap</b> 🎓</p>
+      <p>
+        • 🌱 Currently learning: <b>Software Development &amp; Web Technologies</b><br>
+        • 🎓 Major: <b>Teknologi Rekayasa Perangkat Lunak</b><br>
+        • 📫 Reach me: <a href="mailto:wldnbhaq@gmail.com">wldnbhaq@gmail.com</a>
+      </p>
+      <p>
+        <a href="https://github.com/WildanBaihaqii">GitHub</a> •
+        <a href="https://instagram.com/wldnbhq">Instagram</a>
+      </p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHQ2c3hoa3hsMWs3enl0NXZnMWdmcDd6Ynh4YnhoenowYmVnZjV4bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Ost3cngw0Hwm4/giphy.gif" width="240" alt="Profile GIF" />
+    </td>
+  </tr>
 </table>
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<h3>Languages</h3>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" title="HTML5">
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/css3/css3-original.svg" width="45" height="45" alt="CSS" title="CSS">
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" title="JavaScript">
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/php/php-original.svg" width="45" height="45" alt="PHP" title="PHP">
-<br><br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++" title="C++">
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/java/java-original.svg" width="45" height="45" alt="Java" title="Java">
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/python/python-original.svg" width="45" height="45" alt="Python" title="Python">
-</td>
-<td width="50%" align="center" valign="top">
-<h3>Frameworks &amp; Tools</h3>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/laravel/laravel-original.svg" width="45" height="45" alt="Laravel" title="Laravel">
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/flutter/flutter-original.svg" width="45" height="45" alt="Flutter" title="Flutter">
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/mariadb/mariadb-original.svg" width="45" height="45" alt="MariaDB" title="MariaDB">
-<br><br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/git/git-original.svg" width="45" height="45" alt="Git" title="Git">
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/canva/canva-original.svg" width="45" height="45" alt="Canva" title="Canva">
-&nbsp;
-<img src="https://cdn.simpleicons.org/github/8b949e" width="45" height="45" alt="GitHub" title="GitHub">
-</td>
-</tr>
-</table>
+## 🌐 Socials:
+![Discord](https://img.shields.io/badge/Discord-bhqwldn__-%237289DA.svg?logo=discord&logoColor=white) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/wldnbhq) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@wldnbhq) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:wldnbhaq@gmail.com)
 
-<h3>GitHub Stats</h3>
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
-<table>
-<tr>
-<td align="center"><img src="https://github-readme-stats.shion.dev/api?username=WildanBaihaqii&amp;theme=dark&amp;hide_border=true" alt="GitHub Stats"></td>
-<td align="center"><img src="https://github-readme-stats.shion.dev/api/top-langs/?username=WildanBaihaqii&amp;theme=dark&amp;hide_border=true&amp;layout=compact" alt="Top Languages"></td>
-</tr>
-<tr>
-<td colspan="2" align="center"><img src="https://streak-stats.demolab.com/?user=WildanBaihaqii&amp;theme=dark&amp;hide_border=true" alt="GitHub Streak"></td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td align="center">
-<h3>Find Me</h3>
-<a href="https://instagram.com/wldnbhq"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&amp;logo=Instagram&amp;logoColor=white" alt="Instagram"></a>
-<a href="https://tiktok.com/@wldnbhq"><img src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&amp;logo=TikTok&amp;logoColor=white" alt="TikTok"></a>
-<a href="mailto:wldnbhaq@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
-<img src="https://img.shields.io/badge/Discord-bhqwldn__-%237289DA?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord">
-</td>
-</tr>
-</table>
-
-</div>
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=WildanBaihaqii&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=WildanBaihaqii&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=WildanBaihaqii&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
