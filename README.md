@@ -42,10 +42,6 @@ Politeknik Negeri Cilacap</p>
 
 <table>
 <tr>
-<td align="center"><img src="https://github-readme-stats.shion.dev/api?username=WildanBaihaqii&amp;theme=dark&amp;hide_border=true&amp;include_all_commits=false&amp;count_private=false" alt="GitHub Stats"></td>
-<td align="center"><img src="https://github-readme-stats.shion.dev/api/top-langs/?username=WildanBaihaqii&amp;theme=dark&amp;hide_border=true&amp;layout=compact" alt="Top Languages"></td>
-</tr>
-<tr>
 <td colspan="2" align="center"><img src="https://streak-stats.demolab.com/?user=WildanBaihaqii&amp;theme=dark&amp;hide_border=true" alt="GitHub Streak"></td>
 </tr>
 </table>
